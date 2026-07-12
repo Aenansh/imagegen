@@ -1,36 +1,164 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ImageGen
 
-## Getting Started
+A modern web application built with Next.js 15 for generating and managing images. This project leverages cutting-edge technologies to provide a seamless user experience.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Next.js 15** - Latest React framework with Turbopack for fast development
+- **TypeScript** - Type-safe development experience
+- **Tailwind CSS** - Utility-first styling framework
+- **Form Handling** - React Hook Form with Zod validation
+- **Database** - MongoDB integration with Mongoose
+- **Authentication** - Secure password hashing with bcryptjs
+- **UI Components** - Radix UI components with customizable styling
+- **Icons** - Lucide React for consistent iconography
+- **HTTP Client** - Axios for API requests
+
+## 🛠️ Tech Stack
+
+### Frontend
+- **React 19** - UI library
+- **Next.js 15.5.3** - Full-stack React framework
+- **TypeScript** - JavaScript with static typing
+- **Tailwind CSS 4** - CSS framework
+- **Radix UI** - Accessible component library
+- **React Hook Form** - Form state management
+- **Lucide React** - Icon library
+
+### Backend
+- **MongoDB** - NoSQL database
+- **Mongoose** - MongoDB object modeling
+- **Axios** - HTTP client
+
+### Development Tools
+- **ESLint** - Code quality and style enforcement
+- **Turbopack** - Next-generation bundler for faster builds
+
+## 📦 Installation
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Steps
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Aenansh/imagegen.git
+   cd imagegen
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Set up environment variables**
+   Create a `.env.local` file in the root directory with necessary configuration:
+   ```
+   MONGODB_URI=your_mongodb_connection_string
+   ```
+
+4. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+   Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
+
+## 🏗️ Project Structure
+
+```
+imagegen/
+├── app/                  # Next.js app directory
+│   ├── layout.tsx       # Root layout component
+│   └── globals.css      # Global styles
+├── components/          # Reusable React components
+├── lib/                 # Utility functions and helpers
+├── models/              # Database models (Mongoose schemas)
+├── utils/               # Additional utility functions
+├── public/              # Static assets
+├── components.json      # UI component configuration
+├── next.config.ts       # Next.js configuration
+├── tailwind.config.ts   # Tailwind CSS configuration
+├── tsconfig.json        # TypeScript configuration
+├── postcss.config.mjs   # PostCSS configuration
+└── package.json         # Project dependencies
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📝 Available Scripts
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **`npm run dev`** - Start the development server with Turbopack
+- **`npm run build`** - Build the application for production with Turbopack
+- **`npm start`** - Start the production server
+- **`npm run lint`** - Run ESLint to check code quality
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎨 Styling
 
-## Learn More
+This project uses **Tailwind CSS 4** for styling with the following features:
+- Utility-first CSS approach
+- Dark mode support (configurable)
+- Custom theme configuration available in `tailwind.config.ts`
+- Integrated with PostCSS for advanced CSS features
 
-To learn more about Next.js, take a look at the following resources:
+## 📦 Dependencies Overview
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Key Dependencies
+- `next@15.5.3` - React framework
+- `react@19.1.0` & `react-dom@19.1.0` - UI library
+- `tailwindcss@4` - Styling
+- `mongoose@8.18.1` - Database ORM
+- `react-hook-form@7.63.0` - Form management
+- `zod@4.1.11` - Schema validation
+- `axios@1.12.2` - HTTP requests
+- `bcryptjs@3.0.2` - Password hashing
+- `@radix-ui/*` - Accessible UI components
+- `lucide-react@0.544.0` - Icon library
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🔒 Security Features
 
-## Deploy on Vercel
+- **Password Hashing** - bcryptjs for secure password storage
+- **Form Validation** - Zod schema validation
+- **Type Safety** - TypeScript for compile-time error checking
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📚 Learn More
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Next.js Documentation](https://nextjs.org/docs) - Learn about Next.js features
+- [React Documentation](https://react.dev) - React fundamentals
+- [Tailwind CSS Docs](https://tailwindcss.com/docs) - Styling guide
+- [Mongoose Documentation](https://mongoosejs.com) - Database modeling
+
+## 🚀 Deployment
+
+### Deploy on Vercel
+
+The easiest way to deploy ImageGen is using the [Vercel Platform](https://vercel.com):
+
+1. Push your code to a GitHub repository
+2. Import the project into Vercel
+3. Vercel will automatically detect Next.js and configure the build settings
+4. Set your environment variables in the Vercel dashboard
+5. Deploy with a single click
+
+For detailed deployment instructions, check the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying).
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to:
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📧 Contact
+
+For questions or suggestions, please reach out through GitHub Issues or contact the project owner directly.
+
+---
+
+**Happy coding! 🎉**
